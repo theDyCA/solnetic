@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-neon-blue: #00f3ff;
+  --color-neon-pink: #ff00ff;
+  --color-neon-green: #0aff00;
+  --color-cyber-black: #0a0a0a;
+  --color-cyber-gray: #1a1a1a;
+}
+
+:root {
+  --neon-blue: #00f3ff;
+  --neon-pink: #ff00ff;
+  --neon-green: #0aff00;
+  --bg-dark: #050505;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a; 
+}
+ 
+::-webkit-scrollbar-thumb {
+  background: #333; 
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555; 
+}
+
+/* Wallet Adapter Overrides */
+.wallet-adapter-button {
+  font-family: 'Inter', sans-serif;
+  background-color: transparent !important;
+  border: 1px solid var(--neon-blue) !important;
+  color: var(--neon-blue) !important;
+  font-weight: 600 !important;
+  transition: all 0.3s ease !important;
+  height: 48px !important;
+}
+
+.wallet-adapter-button:hover {
+  background-color: rgba(0, 243, 255, 0.1) !important;
+  box-shadow: 0 0 15px rgba(0, 243, 255, 0.5) !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: #1a1a1a !important;
+  border: 1px solid #333 !important;
+}
