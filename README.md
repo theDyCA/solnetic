@@ -1,73 +1,36 @@
-# React + TypeScript + Vite
+# ⚡ Solnetic (索能兽)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> **The First On-Chain "Proof of Activity" Companion.**
+> *Submitted to the Solana Vibe Coding Hackathon (Consumer & Entertainment Track).*
 
-Currently, two official plugins are available:
+## 📖 Concept
+**Motion is Life.**
+Solnetic doesn't care about your wallet balance. It feeds on your **Transaction Frequency (Gas)**.
+*   **Active:** If you transact often, the beast is alive, glowing, and provides free Alpha.
+*   **Dormant:** If your wallet goes cold (>24h inactivity), the beast sleeps. You must pay a "Wake Up Fee" (Micro-transaction) to access it.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🎮 Features
+*   **Real-time Activity Check:** Connects to Solana Devnet to check your last transaction signature.
+*   **Reactive UI:** The pet breathes, glows, and sleeps based on your on-chain behavior.
+*   **Demo Mode:** Try the full loop without connecting a wallet (Guest Access).
+*   **Alpha Rewards:** Simulates market insights unlocked by activity.
 
-## React Compiler
+## 🛠 Tech Stack
+*   React 19 + Vite
+*   Tailwind CSS v4 + Framer Motion
+*   @solana/web3.js + Wallet Adapter
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🚀 How to Run
+1.  Clone the repo:
+    ```bash
+    git clone https://github.com/YOUR_GITHUB_USERNAME/solnetic.git
+    cd solnetic
+    ```
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+3.  Run the app:
+    ```bash
+    npm run dev
+    ```
